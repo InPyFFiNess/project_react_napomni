@@ -1,4 +1,3 @@
-/* Общие стили */
 * {
   box-sizing: border-box;
   transition: all 0.3s ease;
@@ -26,7 +25,6 @@ body, .app {
   padding: 40px 20px;
 }
 
-/* Заголовки */
 h1 {
   font-size: 2.5rem;
   margin-bottom: 10px;
@@ -41,7 +39,6 @@ h2 {
   padding-bottom: 5px;
 }
 
-/* Переключатель темы */
 .theme-toggle {
   display: flex;
   align-items: center;
@@ -55,7 +52,6 @@ h2 {
   transform: scale(1.3);
 }
 
-/* Форма */
 .form {
   display: flex;
   gap: 10px;
@@ -87,7 +83,6 @@ h2 {
   background: #005fa3;
 }
 
-/* Список */
 .list {
   list-style: none;
   padding: 0;
@@ -114,7 +109,6 @@ h2 {
   opacity: 0.6;
 }
 
-/* Кнопки действий */
 .actions button {
   margin-left: 8px;
   padding: 8px 12px;
@@ -146,7 +140,7 @@ h2 {
 .actions button:not(.delete):hover {
   background: #3d8b40;
 }
-/* Блоки логина и регистрации */
+
 .auth-box {
   background: #fff;
   padding: 25px;
